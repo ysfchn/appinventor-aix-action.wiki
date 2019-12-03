@@ -95,6 +95,11 @@ Example:
 
 9. Replace **`folderName`** word with folder name which you created recently in step #3. (In this case, folder name is `socketio`)
 
+Example:
+```xml
+<copy toFile="${public.deps.dir}/socket.io-client-1.0.0.jar" file="${lib.dir}/socketio/socket.io-client-1.0.0.jar" />
+```
+
 10. Commit/save changes.
 
 ### Referencing the library
