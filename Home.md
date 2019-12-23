@@ -102,6 +102,8 @@ Example:
 
 10. Commit/save changes.
 
+11. Go back to your `build.yml` file and replace App Inventor sources Git URL with your own fork's Git URL.
+
 ### Referencing the library
 
 To use libraries in your extension;
