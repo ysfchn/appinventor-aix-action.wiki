@@ -37,29 +37,16 @@ jobs:
       uses: ysfchn/appinventor-aix-action@master
       with:
           source: 'https://github.com/mit-cml/appinventor-sources.git'
-    - name: Create Release
-      id: create_release
-      uses: actions/create-release@v1.0.0
-      env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    - name: Upload Artifact
+      id: upload-artifact
+      uses: actions/upload-artifact@v1.0.0
       with:
-          tag_name: ${{ github.ref }}
-          release_name: Release ${{ github.ref }}
-          draft: true
-          prerelease: false
-    - name: Upload Release Asset
-      id: upload-release-asset 
-      uses: actions/upload-release-asset@v1.0.1
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      with:
-        upload_url: ${{ steps.create_release.outputs.upload_url }}
-        asset_path: appinventor-sources/appinventor/components/build/extensions/${{ steps.build_aix.outputs.file }}
-        asset_name: ${{ steps.build_aix.outputs.file }}
-        asset_content_type: application/zip
+        name: ${{ steps.build_aix.outputs.file }}
+        path: appinventor-sources/appinventor/components/build/extensions/${{ steps.build_aix.outputs.file }}
+
 ```
 
-6. Commit changes, and wait for your extension to compile. When build finished successfully, you need to go "Releases" tab in your repository and get the your .aix file.
+6. Commit changes, and wait for your extension to compile. When build finished successfully, you need to go "Actions" tab in your repository, find Artifacts button and get the your .aix file.
 
 Done!
 
