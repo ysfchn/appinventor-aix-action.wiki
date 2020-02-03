@@ -6,12 +6,10 @@
 For example, if your extension's package name is `com.yusufcihan.maths` then your directory tree must be like this:
 
 ```
-/src/com/yusufcihan/
+/src/com/yusufcihan/Maths/
 ```
 
-![Directory structure](https://yusufcihan.com/tutorials/aix-action/2.png)
-
-3. Lastly, add your Java source code to the inner folder like the above picture.
+3. Lastly, add your Java source code to the inner folder.
 
 If you created the folders in your computer, upload the `src` folder with all subdirectories to the GitHub, you can do that by using drag-drop upload feature or with GitHub Desktop.
 
